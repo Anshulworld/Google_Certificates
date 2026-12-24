@@ -15,13 +15,11 @@ A curated collection of my completed **Google** professional certificates, speci
 
 ## 🏆 Completed Certificates & Programs
 
-| Program / Certificate | Status | Folder / Files | Certificate |
-| :--- | :---: | :---: | :---: |
-| **Google AI Essentials** | ✅ Completed | [View Folder](./Googel_AI_Essentials) | [Add Certificate Link](#) |
-| **Google AI Professional Certificate** | ✅ Completed | [View Folder](./Google_AI_Professional_Certificate) | [Add Certificate Link](#) |
-| **Google Data Analytics Professional Certificate** | ✅ Completed | [View Folder](./Google_Data_Analytics_Professional_Certificate) | [Add Certificate Link](#) |
-
-*(Update the table with your Coursera/Credly verification URLs as you finalize them.)*
+| Program / Certificate | Status | Folder / Files |
+| :--- | :---: | :---: |
+| **Google AI Essentials** | ✅ Completed | [View Folder](./Googel_AI_Essentials) |
+| **Google AI Professional Certificate** | ✅ Completed | [View Folder](./Google_AI_Professional_Certificate) |
+| **Google Data Analytics Professional Certificate** | ✅ Completed | [View Folder](./Google_Data_Analytics_Professional_Certificate) |
 
 ---
 
